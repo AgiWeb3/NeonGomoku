@@ -1,0 +1,5 @@
+{
+  "name": "Neon Gomoku",
+  "description": "A modern, Gen-Z styled Gomoku (Five-in-a-Row) game featuring 2D/3D modes, online multiplayer, AI opponents, and a global ranking system.",
+  "requestFramePermissions": []
+}
